@@ -1,0 +1,33 @@
+# Passwords and API keys
+.env
+.env.*
+*.key
+kaggle.json
+
+# MRI images and saved image features (link to the original source instead)
+/data/
+/dataset/
+Alzhiehmer_MRI_Data/
+*.npz
+*.npy
+*.nii
+*.nii.gz
+
+# Trained models
+*.keras
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Logs
+logs/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
